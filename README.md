@@ -53,7 +53,7 @@ implements its own auth, so anything your `kubectl` already supports (EKS, GKE, 
 
 ## Requirements
 
-- DBeaver Community Edition (see [Compatibility](#compatibility) below).
+- DBeaver Community Edition.
 - Works on Windows, macOS, and Linux (see [Compatibility](#compatibility) for what's been
   manually verified on each).
 - A `kubectl` binary reachable by DBeaver (on `PATH`, or an absolute path configured in the
